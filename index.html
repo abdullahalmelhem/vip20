@@ -148,9 +148,16 @@
                     </div>
 
                     <input type="text" id="inp-issuer" placeholder="الجهة المصدرة (صادر عن)" class="w-full bg-[#002623] border border-[#428177] text-white rounded-lg p-3 text-xs focus:border-[#b9a779] focus:outline-none">
-                    <div>
-                        <label class="text-[10px] text-[#b9a779] mr-1 block mb-1">تاريخ الإصدار</label>
-                        <input type="date" id="inp-issue-date" class="w-full bg-[#002623] border border-[#428177] text-white rounded-lg p-2 text-xs focus:border-[#b9a779] focus:outline-none">
+                    
+                    <div class="grid grid-cols-2 gap-2">
+                        <div>
+                            <label class="text-[10px] text-[#b9a779] mr-1 block mb-1">تاريخ الإصدار</label>
+                            <input type="date" id="inp-issue-date" class="w-full bg-[#002623] border border-[#428177] text-white rounded-lg p-2 text-xs focus:border-[#b9a779] focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="text-[10px] text-[#b9a779] mr-1 block mb-1">مدة الصلاحية (أيام)</label>
+                            <input type="number" id="inp-valid-days" value="1" min="1" placeholder="مثلاً: 5" class="w-full bg-[#002623] border border-[#428177] text-white rounded-lg p-2 text-xs focus:border-[#b9a779] focus:outline-none">
+                        </div>
                     </div>
                 </div>
 
@@ -202,29 +209,29 @@
                 </div>
 
                 <div class="bg-[#002623] border-r-4 border-r-[#b9a779] rounded p-4 mb-4 text-right shadow-md border border-[#428177]/20">
-                    <p class="text-[#b9a779] text-[10px] mb-1">الاسم المصرح له</p>
-                    <h1 id="view-name" class="text-2xl font-bold text-white leading-tight">...</h1>
+                    <p class="text-[#b9a779] text-sm mb-1 font-bold">الاسم المصرح له</p>
+                    <h1 id="view-name" class="text-3xl font-bold text-white leading-tight">...</h1>
                 </div>
 
-                <div class="grid grid-cols-2 gap-px bg-[#428177]/30 border border-[#428177]/30 rounded-lg overflow-hidden text-right text-[11px] max-h-[50vh] overflow-y-auto">
-                    <div class="bg-[#002623] p-3"><span class="block text-[#b9a779] text-[9px] mb-0.5">الجهة المستضيفة</span><span id="view-host" class="text-white font-bold">...</span></div>
-                    <div class="bg-[#002623] p-3"><span class="block text-[#b9a779] text-[9px] mb-0.5">تاريخ الزيارة</span><span id="view-date" class="text-white">...</span></div>
+                <div class="grid grid-cols-2 gap-px bg-[#428177]/30 border border-[#428177]/30 rounded-lg overflow-hidden text-right max-h-[50vh] overflow-y-auto">
+                    <div class="bg-[#002623] p-4"><span class="block text-[#b9a779] text-sm mb-1 font-bold">الجهة المستضيفة</span><span id="view-host" class="text-white font-bold text-base">...</span></div>
+                    <div class="bg-[#002623] p-4"><span class="block text-[#b9a779] text-sm mb-1 font-bold">تاريخ الزيارة</span><span id="view-date" class="text-white font-bold text-base">...</span></div>
                     
-                    <div class="bg-[#002623] p-3"><span class="block text-[#b9a779] text-[9px] mb-0.5">الوقت</span><span id="view-time" class="text-white">...</span></div>
-                    <div class="bg-[#002623] p-3"><span class="block text-[#b9a779] text-[9px] mb-0.5">السبب</span><span id="view-reason" class="text-white">...</span></div>
+                    <div class="bg-[#002623] p-4"><span class="block text-[#b9a779] text-sm mb-1 font-bold">الوقت</span><span id="view-time" class="text-white font-bold text-base">...</span></div>
+                    <div class="bg-[#002623] p-4"><span class="block text-[#b9a779] text-sm mb-1 font-bold">السبب</span><span id="view-reason" class="text-white font-bold text-base">...</span></div>
                     
-                    <div class="bg-[#002623] p-3"><span class="block text-[#b9a779] text-[9px] mb-0.5">المرافقين</span><span id="view-guests" class="text-white">...</span></div>
-                    <div class="bg-[#002623] p-3"><span class="block text-[#b9a779] text-[9px] mb-0.5">البوابة</span><span id="view-gate" class="text-white">...</span></div>
+                    <div class="bg-[#002623] p-4"><span class="block text-[#b9a779] text-sm mb-1 font-bold">المرافقين</span><span id="view-guests" class="text-white font-bold text-xl">...</span></div>
+                    <div class="bg-[#002623] p-4"><span class="block text-[#b9a779] text-sm mb-1 font-bold">البوابة</span><span id="view-gate" class="text-white font-bold text-base">...</span></div>
                     
-                    <div class="bg-[#002623] p-3"><span class="block text-[#b9a779] text-[9px] mb-0.5">عدد المركبات</span><span id="view-car" class="text-[#b9a779] font-bold">...</span></div>
-                    <div class="bg-[#002623] p-3"><span class="block text-[#b9a779] text-[9px] mb-0.5">السلاح</span><span id="view-weapon" class="text-[#b9a779] font-bold">...</span></div>
+                    <div class="bg-[#002623] p-4"><span class="block text-[#b9a779] text-sm mb-1 font-bold">عدد المركبات</span><span id="view-car" class="text-[#b9a779] font-bold text-xl">...</span></div>
+                    <div class="bg-[#002623] p-4"><span class="block text-[#b9a779] text-sm mb-1 font-bold">السلاح</span><span id="view-weapon" class="text-[#b9a779] font-bold text-base">...</span></div>
                     
-                    <div class="bg-[#002623] p-3 border-t border-[#428177]/30"><span class="block text-[#b9a779] text-[9px] mb-0.5">صادر عن</span><span id="view-issuer" class="text-white">...</span></div>
-                    <div class="bg-[#002623] p-3 border-t border-[#428177]/30"><span class="block text-[#b9a779] text-[9px] mb-0.5">تاريخ الإصدار</span><span id="view-issue-date" class="text-white">...</span></div>
+                    <div class="bg-[#002623] p-4 border-t border-[#428177]/30"><span class="block text-[#b9a779] text-sm mb-1 font-bold">صادر عن</span><span id="view-issuer" class="text-white font-bold text-base">...</span></div>
+                    <div class="bg-[#002623] p-4 border-t border-[#428177]/30"><span class="block text-[#b9a779] text-sm mb-1 font-bold">تاريخ الإصدار</span><span id="view-issue-date" class="text-white font-bold text-base">...</span></div>
                 </div>
 
                 <div class="mt-4 opacity-70">
-                    <p class="text-[9px] text-[#b9a779]">هذا التصريح رسمي ويستخدم لمرة واحدة</p>
+                    <p class="text-[9px] text-[#b9a779]">هذا التصريح رسمي ويستخدم حسب المدة المحددة</p>
                 </div>
             </div>
 
@@ -233,7 +240,7 @@
                     <svg class="w-12 h-12 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
                 </div>
                 <h2 class="text-2xl font-bold text-red-500 mb-2">عذراً، التصريح منتهي</h2>
-                <p class="text-[#428177] text-sm">انتهت صلاحية هذا التصريح (مر أكثر من 24 ساعة)</p>
+                <p id="expired-msg-text" class="text-[#428177] text-sm">انتهت صلاحية هذا التصريح</p>
                 <div class="mt-8 bg-[#002623] border border-[#428177] rounded-lg p-4 w-full">
                     <p class="text-[#b9a779] text-[10px] mb-1">اسم صاحب التصريح المنتهي</p>
                     <h3 id="expired-name" class="text-lg font-bold text-white">...</h3>
@@ -268,13 +275,15 @@
             const ts = params.get('ts');
             
             if (ts) {
+                const vd = params.get('vd') || "1"; // جلب مدة الصلاحية من الرابط (إذا لم توجد تعتبر يوماً واحداً)
                 const now = Date.now();
                 const diff = now - parseInt(ts);
-                const oneDayMs = 24 * 60 * 60 * 1000; // 24 ساعة
+                const validMs = parseInt(vd) * 24 * 60 * 60 * 1000; // حساب المدة بالملي ثانية
 
-                if (diff > oneDayMs) {
+                if (diff > validMs) {
                     document.getElementById('expired-view').classList.remove('hidden');
                     document.getElementById('expired-name').innerText = params.get('n');
+                    document.getElementById('expired-msg-text').innerText = `انتهت صلاحية هذا التصريح (المدة المحددة: ${vd} يوم)`;
                     return; 
                 }
             }
@@ -347,6 +356,7 @@
                 w: document.getElementById('inp-weapon').value,
                 i: document.getElementById('inp-issuer').value,
                 id: document.getElementById('inp-issue-date').value,
+                vd: document.getElementById('inp-valid-days').value || "1", // إضافة حقل مدة الصلاحية للبيانات
                 ts: Date.now()
             };
 
